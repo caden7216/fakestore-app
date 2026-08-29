@@ -1,0 +1,17 @@
+/* My own styles on top of Bootstrap */
+
+body {
+  background-color: #f8f9fa;
+}
+
+/* keep all the product images the same size so the cards line up */
+.product-image {
+  height: 200px;
+  object-fit: contain;
+  padding: 15px;
+}
+
+.details-image {
+  max-height: 350px;
+  object-fit: contain;
+}
